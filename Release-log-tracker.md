@@ -15,7 +15,8 @@ all intermediate versions.
 
 #### Enhancements
 
-- 
+- Add tests from the Quickstart Guide to the tests folder ([#26](https://github.com/JuliaReach/RangeEnclosures.jl/pull/26))
+
 #### Bug-fixes
 
 - 
