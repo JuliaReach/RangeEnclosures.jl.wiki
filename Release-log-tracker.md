@@ -11,7 +11,8 @@ all intermediate versions.
 
 #### Features
 
-- 
+- Accept polynomial function as input ([#31](https://github.com/JuliaReach/RangeEnclosures.jl/pull/31))
+
 
 #### Enhancements
 
