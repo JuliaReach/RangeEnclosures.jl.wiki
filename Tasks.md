@@ -17,3 +17,7 @@ enclose(f, dom, TM(order=10), Static(nchunks=10))
 enclose(f, dom, IA(), Dynamic(maxdepth=10))
 ...
 ```
+
+## Add benchmarks
+
+- #45, #46, #47
