@@ -13,3 +13,9 @@ For development-related resources, see the [JuliaReach Developer's Documentation
 - https://www.lix.polytechnique.fr/~liberti/teaching/globalopt-lima.pdf
 - http://www.globaloptimization.org/publications/software/
 - https://www.mat.univie.ac.at/~neum/glopt/software_g.html
+
+--- 
+
+## API Ideas
+
+- https://github.com/JuliaIntervals/IntervalOptimisation.jl/issues/24
